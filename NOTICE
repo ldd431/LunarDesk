@@ -1,0 +1,19 @@
+This product is a modified fork of dogeCalendar v0.1.9
+(https://github.com/l9rw/dogeCalendar), originally licensed under
+the Apache License, Version 2.0.
+
+Modifications include:
+- rebranding to LunarDesk and a new application identifier;
+- replacement of the taskbar interaction with a visible, non-injecting
+  overlay limited to the native clock rectangle;
+- removal of the default WH_MOUSE_LL global hook;
+- removal of upstream automatic-update endpoints;
+- addition of a three-line taskbar clock (time / weekday+date / lunar);
+- addition of 数九, 腊八 and 小年 labels;
+- hidden taskbar date/time format settings that changed global locale;
+- product-specific startup and fullscreen/auto-hide behavior.
+
+Modification date: 2026-12-05.
+
+This product is not affiliated with, or endorsed by, the upstream
+dogeCalendar author or YXCalendar (优效日历).
