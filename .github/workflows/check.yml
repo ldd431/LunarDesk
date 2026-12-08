@@ -49,5 +49,12 @@ jobs:
       - name: cargo check
         run: cargo check --manifest-path src-tauri/Cargo.toml
 
-      - name: cargo test
-        run: cargo test --manifest-path src-tauri/Cargo.toml
+      - name: cargo test (Windows, manifest for comctl32 v6)
+        if: runner.os == 'Windows'
+        env:
+          LUNARDESK_TEST_MANIFEST: '1'
+        run: cargo test --lib --manifest-path src-tauri/Cargo.toml
+
+      - name: cargo test (macOS)
+        if: runner.os != 'Windows'
+        run: cargo test --lib --manifest-path src-tauri/Cargo.toml
